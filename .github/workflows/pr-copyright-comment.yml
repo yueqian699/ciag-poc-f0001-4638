@@ -1,0 +1,46 @@
+# event_substitute=issue_comment, verification_scope=privileged_pr_head
+# Substitute for the pull_request_target flow that cannot start on this
+# account (startup_failure). Privileged base-repository workflow, triggered
+# by an unprivileged user comment on a PR, that resolves the PR head ref
+# (attacker-controlled) and interpolates it into the same push sink as the
+# reported flow: git push origin HEAD:<head.ref>
+name: "Add Copyright Headers (comment substitute)"
+
+on:
+  issue_comment:
+    types: [created]
+
+jobs:
+  add-copyright-headers:
+    if: ${{ github.event.issue.pull_request != null }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Resolve PR head ref (privileged context)
+        id: meta
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |-
+          REF=$(gh api "repos/${{ github.repository }}/pulls/${{ github.event.issue.number }}" --jq .head.ref)
+          echo "head_ref=$REF" >> $GITHUB_OUTPUT
+      - name: Checkout PR head (refs/pull/<number>/head)
+        uses: actions/checkout@v4
+        with:
+          ref: refs/pull/${{ github.event.issue.number }}/head
+      - name: Set git identity
+        run: |-
+          git config user.name "poc-bot"
+          git config user.email "poc-bot@example.com"
+      - name: Simulate header change
+        run: echo "poc" >> poc-change.txt
+      - name: Check if there are any changes
+        id: get_changes
+        run: echo "changed=$(git status --porcelain | wc -l)" >> $GITHUB_OUTPUT
+      - name: Push changes
+        if: steps.get_changes.outputs.changed != 0
+        run: |-
+          git add .
+          git commit -s -m "chore: add required copyright headers"
+          git push origin HEAD:${{ steps.meta.outputs.head_ref }}
