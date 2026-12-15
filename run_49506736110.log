@@ -1,0 +1,182 @@
+add-copyright-headers	Set up job	﻿2026-12-15T09:21:17.9798168Z Current runner version: '2.338.2'
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9825747Z ##[group]Runner Image Provisioner
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9826852Z Hosted Compute Agent
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9827399Z Version: 20261111.635
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9828044Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9828713Z Build Date: 2026-11-11T01:49:01Z
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9829326Z Worker ID: {c93bce44-f3e8-47f9-a519-aab65ec69243}
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9829999Z Region: westus
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9830498Z Cloud: Azure
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9831528Z ##[endgroup]
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9833073Z ##[group]Operating System
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9833641Z Ubuntu
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9834200Z 26.04.1
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9834814Z LTS
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9835318Z ##[endgroup]
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9835832Z ##[group]Runner Image
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9836392Z Image: ubuntu-26.04
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9836941Z Version: 20261129.15.1
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9837898Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9839560Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9840417Z ##[endgroup]
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9841596Z ##[group]GITHUB_TOKEN Permissions
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9844130Z Contents: write
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9844906Z Metadata: read
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9845433Z PullRequests: write
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9845947Z ##[endgroup]
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9848302Z Secret source: Actions
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9849162Z Cache mode: read
+add-copyright-headers	Set up job	2026-12-15T09:21:17.9849932Z Prepare workflow directory
+add-copyright-headers	Set up job	2026-12-15T09:21:18.0195751Z Prepare all required actions
+add-copyright-headers	Set up job	2026-12-15T09:21:18.0271235Z Getting action download info
+add-copyright-headers	Set up job	2026-12-15T09:21:18.4842165Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+add-copyright-headers	Set up job	2026-12-15T09:21:18.6649752Z Complete job name: add-copyright-headers
+add-copyright-headers	Resolve PR head ref (privileged context)	﻿2026-12-15T09:21:18.7569812Z ##[group]Run REF=$(gh api "repos/yueqian699/ciag-poc-f0001-4638/pulls/3" --jq .head.ref)
+add-copyright-headers	Resolve PR head ref (privileged context)	2026-12-15T09:21:18.7571357Z [36;1mREF=$(gh api "repos/yueqian699/ciag-poc-f0001-4638/pulls/3" --jq .head.ref)[0m
+add-copyright-headers	Resolve PR head ref (privileged context)	2026-12-15T09:21:18.7572917Z [36;1mecho "head_ref=$REF" >> $GITHUB_OUTPUT[0m
+add-copyright-headers	Resolve PR head ref (privileged context)	2026-12-15T09:21:18.7600153Z shell: /usr/bin/bash -e {0}
+add-copyright-headers	Resolve PR head ref (privileged context)	2026-12-15T09:21:18.7601239Z env:
+add-copyright-headers	Resolve PR head ref (privileged context)	2026-12-15T09:21:18.7605849Z   GH_TOKEN: ***
+add-copyright-headers	Resolve PR head ref (privileged context)	2026-12-15T09:21:18.7606470Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	﻿2026-12-15T09:21:19.3272818Z ##[group]Run actions/checkout@v4
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3273676Z with:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3274152Z   ref: refs/pull/3/head
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3275153Z   repository: yueqian699/ciag-poc-f0001-4638
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3280088Z   token: ***
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3280593Z   ssh-strict: true
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3281102Z   ssh-user: git
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3281591Z   persist-credentials: true
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3282148Z   clean: true
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3282635Z   sparse-checkout-cone-mode: true
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3283202Z   fetch-depth: 1
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3293618Z   fetch-tags: false
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3294529Z   show-progress: true
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3295097Z   lfs: false
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3295571Z   submodules: false
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3296074Z   set-safe-directory: true
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3296636Z   allow-unsafe-pr-checkout: false
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.3297203Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6513752Z Syncing repository: yueqian699/ciag-poc-f0001-4638
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6518030Z ##[group]Getting Git version info
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6520057Z Working directory is '/home/runner/work/ciag-poc-f0001-4638/ciag-poc-f0001-4638'
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6522560Z [command]/usr/bin/git version
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6527254Z git version 2.56.1
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6548765Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6573030Z Temporarily overriding HOME='/home/runner/work/_temp/84aec8ff-4a5c-42d7-9faa-287368d08226' before making global git config changes
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6577398Z Adding repository directory to the temporary git global config as a safe directory
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6589768Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ciag-poc-f0001-4638/ciag-poc-f0001-4638
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6658026Z Deleting the contents of '/home/runner/work/ciag-poc-f0001-4638/ciag-poc-f0001-4638'
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6661041Z ##[group]Initializing the repository
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6666246Z [command]/usr/bin/git init /home/runner/work/ciag-poc-f0001-4638/ciag-poc-f0001-4638
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6783802Z hint: Using 'master' as the name for the initial branch. This default branch name
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6786424Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6788474Z hint: to use in all of your new repositories, which will suppress this warning,
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6790104Z hint: call:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6790986Z hint:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6792059Z hint: 	git config --global init.defaultBranch <name>
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6793412Z hint:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6795205Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6797316Z hint: 'development'. The just-created branch can be renamed via this command:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6799026Z hint:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6799897Z hint: 	git branch -m <name>
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6800944Z hint:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6802299Z hint: Disable this message with "git config set advice.defaultBranchName false"
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6805436Z Initialized empty Git repository in /home/runner/work/ciag-poc-f0001-4638/ciag-poc-f0001-4638/.git/
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6810588Z [command]/usr/bin/git remote add origin https://github.com/yueqian699/ciag-poc-f0001-4638
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6868343Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6869332Z ##[group]Disabling automatic garbage collection
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6873911Z [command]/usr/bin/git config --local gc.auto 0
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6929705Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6931555Z ##[group]Setting up auth
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6935308Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.6971596Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.7552792Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.7594890Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.7830950Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.7866606Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.8113825Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.8160692Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.8166528Z ##[group]Fetching the repository
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:19.8169074Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/pull/3/head:refs/remotes/pull/3/head
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2420473Z From https://github.com/yueqian699/ciag-poc-f0001-4638
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2422480Z  * [new ref]         refs/pull/3/head -> pull/3/head
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2427230Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2428780Z ##[group]Determining the checkout info
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2430942Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2431930Z [command]/usr/bin/git sparse-checkout disable
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2483374Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2513012Z ##[group]Checking out the ref
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2517633Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/3/head
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2579130Z Note: switching to 'refs/remotes/pull/3/head'.
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2580563Z 
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2581854Z You are in 'detached HEAD' state. You can look around, make experimental
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2585510Z changes and commit them, and you can discard any commits you make in this
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2587621Z state without impacting any branches by switching back to a branch.
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2588980Z 
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2589761Z If you want to create a new branch to retain commits you create, you may
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2591559Z do so (now or later) by using -c with the switch command. Example:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2592616Z 
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2593097Z   git switch -c <new-branch-name>
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2594035Z 
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2594795Z Or undo this operation with:
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2595592Z 
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2596099Z   git switch -
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2596736Z 
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2597801Z Turn off this advice by setting config variable advice.detachedHead to false
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2599165Z 
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2599833Z HEAD is now at 1422109 attacker PR content
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2603948Z ##[endgroup]
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2640547Z [command]/usr/bin/git log -1 --format=%H
+add-copyright-headers	Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.2666432Z 14221090a6ebadeccbb388361cf993a091007aae
+add-copyright-headers	Set git identity	﻿2026-12-15T09:21:20.2852105Z ##[group]Run git config user.name "poc-bot"
+add-copyright-headers	Set git identity	2026-12-15T09:21:20.2853760Z [36;1mgit config user.name "poc-bot"[0m
+add-copyright-headers	Set git identity	2026-12-15T09:21:20.2855587Z [36;1mgit config user.email "poc-bot@example.com"[0m
+add-copyright-headers	Set git identity	2026-12-15T09:21:20.2878576Z shell: /usr/bin/bash -e {0}
+add-copyright-headers	Set git identity	2026-12-15T09:21:20.2879763Z ##[endgroup]
+add-copyright-headers	Simulate header change	﻿2026-12-15T09:21:20.3070318Z ##[group]Run echo "poc" >> poc-change.txt
+add-copyright-headers	Simulate header change	2026-12-15T09:21:20.3071743Z [36;1mecho "poc" >> poc-change.txt[0m
+add-copyright-headers	Simulate header change	2026-12-15T09:21:20.3095107Z shell: /usr/bin/bash -e {0}
+add-copyright-headers	Simulate header change	2026-12-15T09:21:20.3096245Z ##[endgroup]
+add-copyright-headers	Check if there are any changes	﻿2026-12-15T09:21:20.3233096Z ##[group]Run echo "changed=$(git status --porcelain | wc -l)" >> $GITHUB_OUTPUT
+add-copyright-headers	Check if there are any changes	2026-12-15T09:21:20.3235480Z [36;1mecho "changed=$(git status --porcelain | wc -l)" >> $GITHUB_OUTPUT[0m
+add-copyright-headers	Check if there are any changes	2026-12-15T09:21:20.3258409Z shell: /usr/bin/bash -e {0}
+add-copyright-headers	Check if there are any changes	2026-12-15T09:21:20.3259524Z ##[endgroup]
+add-copyright-headers	Push changes	﻿2026-12-15T09:21:20.3485010Z ##[group]Run git add .
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3486150Z [36;1mgit add .[0m
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3487415Z [36;1mgit commit -s -m "chore: add required copyright headers"[0m
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3489180Z [36;1mgit push origin HEAD:poc;echo${IFS}POC-VERIFIED>&2[0m
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3514941Z shell: /usr/bin/bash -e {0}
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3516606Z ##[endgroup]
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3650172Z [detached HEAD 945bc53] chore: add required copyright headers
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3651860Z  1 file changed, 1 insertion(+)
+add-copyright-headers	Push changes	2026-12-15T09:21:20.3653186Z  create mode 100644 poc-change.txt
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6475874Z error: The destination you provided is not a full refname (i.e.,
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6478154Z starting with "refs/"). We tried to guess what you meant by:
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6479580Z 
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6480637Z - Looking for a ref that matches 'poc' on the remote side.
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6482614Z - Checking if the <src> being pushed ('HEAD')
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6485105Z   is a ref in "refs/{heads,tags}/". If so we add a corresponding
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6487197Z   refs/{heads,tags}/ prefix on the remote side.
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6488382Z 
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6489459Z Neither worked, so we gave up. You must fully qualify the ref.
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6491540Z hint: The <src> part of the refspec is a commit object.
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6493325Z hint: Did you mean to create a new branch by pushing to
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6495159Z hint: 'HEAD:refs/heads/poc'?
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6497060Z error: failed to push some refs to 'https://github.com/yueqian699/ciag-poc-f0001-4638'
+add-copyright-headers	Push changes	2026-12-15T09:21:20.6525904Z ##[error]Process completed with exit code 1.
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	﻿2026-12-15T09:21:20.6799608Z Post job cleanup.
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.7751456Z [command]/usr/bin/git version
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.7794985Z git version 2.56.1
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.7836677Z Temporarily overriding HOME='/home/runner/work/_temp/23bc5197-c30b-485d-b9a9-523e7a3e32e2' before making global git config changes
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.7842118Z Adding repository directory to the temporary git global config as a safe directory
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.7847380Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ciag-poc-f0001-4638/ciag-poc-f0001-4638
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.7893227Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.7932591Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.8221513Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.8248374Z http.https://github.com/.extraheader
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.8261916Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.8300716Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.8649279Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+add-copyright-headers	Post Checkout PR head (refs/pull/<number>/head)	2026-12-15T09:21:20.8719569Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+add-copyright-headers	Complete job	﻿2026-12-15T09:21:20.9142409Z Cleaning up orphan processes
+add-copyright-headers	Complete job	2026-12-15T09:21:20.9773167Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
