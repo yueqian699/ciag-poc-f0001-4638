@@ -1,0 +1,7 @@
+name: poc-pr
+on: pull_request
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pr-probe-ok
